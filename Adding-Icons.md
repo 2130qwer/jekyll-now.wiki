@@ -1,4 +1,4 @@
-###This is a brief guide to finding and adding your own icons to the footer section of jekyll-now. 
+### This is a brief guide to finding and adding your own icons to the footer section of jekyll-now. 
 
 1. Find the icon you want. I suggest going to [here](https://github.com/neilorangepeel/Free-Social-Icons/tree/master/Flat/SVG) to find ones that fit in the same set as the others.
 1. Copy the raw XML text that makes up the SVG icon and save it somewhere, you'll need this in the next step.  
@@ -19,11 +19,11 @@ Congrats you have an encoded icon!
 
 
 1. Now to get it to show up on your website, you need to tell Jekyll where to find it and where to link to. 
-	In `_includes/svg-icons.html` include a line that looks like: 
+	In `_includes/svg-icons.html` include a line that looks like:
 
-		```
-		{% if site.footer-links.SOMENAME %}<a href="your LINK here/{{ site.footer-links.SOMENAME }}"><i class="svg-icon SOMENAME"></i></a>{% endif %}
-		```
+	```
+	{% if site.footer-links.SOMENAME %}<a href="your LINK here/{{ site.footer-links.SOMENAME }}"><i class="svg-icon SOMENAME"></i></a>{% endif %}
+	```
 
 	Where "SOMENAME" is the name you gave it in the previous step, and the link directs to the site you want. 
 Next, in _config.yml add a line under footer-links with the name of your icon, and your username or unique path. 
