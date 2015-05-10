@@ -22,7 +22,7 @@ Congrats you have an encoded icon!
 	In "_includes/svg-icons.html" include a line that looks like: 
 
 		```
-		{% if site.footer-links.SOMENAME %}<a href="your LINK here/{{ 				site.footer-links.SOMENAME><i class="svg-icon SOMENAME"></i></a>{% endif %}
+		{% if site.footer-links.SOMENAME %}<a href="your LINK here/{{site.footer-links.SOMENAME><i class="svg-icon SOMENAME"></i></a>{% endif %}
 		```
 
 	Where "SOMENAME" is the name you gave it in the previous step, and the link directs to the site you want. 
